@@ -68,7 +68,7 @@
 
 | Metric | Primary Account ([@BNTiyan](https://github.com/BNTiyan)) | Projects Account ([@tiyanshjarvis](https://github.com/tiyanshjarvis)) | Combined Total Impact |
 |:---|:---:|:---:|:---:|
-| 📁 **Repositories** | 35+ Public Repositories | Workspace & Tooling Repos | **35+ Active Repos** |
+| 📁 **Repositories** | 46+ Public Repositories | Workspace & Tooling Repos | **46+ Active Repos** |
 | 🌐 **Live Deployed Web Apps** | 5 Deployed Systems | Production Pipelines | **5+ Live Web Applications** |
 | 🤖 **Agentic & AI Architecture** | Multi-Agent Orchestration, RAG (`pgvector`), Gemini API | Automation & CI/CD Pipelines | **Enterprise AI & LLMOps** |
 | 💼 **Engineering Experience** | ADP, Rivian, Fannie Mae, Bosch, Continental | Enterprise & Open Source Development | **10+ Years Full SDLC** |
